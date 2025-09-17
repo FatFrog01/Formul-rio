@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulário</title>
+</head>
+<body>
+    <form action="" id="form">
+        <div class="itens">
+            <p id="nome">Nome:</p>
+            <input type="text"  class="caixa" id="txt_nome">
+        </div>
+        <div class="itens">
+            <p id="endereço">Endereço:</p>
+            <input type="text" class="caixa"  id="txt_ender">
+        </div >
+        <div class="itens">
+            <p id="cep">CEP:</p>
+            <input type="text" name="" class="caixa" placeholder="xx.xxx-xxx" oninput="mascara_cep()" id="txt_cep" maxlength="10">
+        </div>
+        <div class="itens">
+            <p id="cpf">CPF:</p>
+            <input type="text" name="" class="caixa" placeholder="xxx.xxx.xxx-xx" oninput="mascara_cpf()" id="txt_cpf" maxlength="14">
+        </div>
+        <div class="itens">
+            <p id="tel">Telefone:</p>
+            <input type="text" name="" class="caixa" id="txt_tel" placeholder="(xx) x xxxx-xxxx" oninput="mascara_tel()" maxlength="16">
+        </div>
+        <div class="itens">
+            <p id="cnpj">CNPJ:</p>
+            <input type="text" name="" class="caixa"  id="txt_cnpj" placeholder="xx.xxx.xxx/0001-xx" oninput="mascara_cnpj()" maxlength="18">
+        </div>
+        <div class="itens">
+            <p id="cod">CÓDIGO:</p>
+            <input type="text" name="" class="caixa" id="txt_cod" placeholder="xx_xx//xxx-xxx.9.xxx" oninput="mascara_cod()" maxlength="20">
+        </div>
+        <input type="submit" id="submit">
+    </form>
+
+   
+</body>
+<script src="java.js"></script>
+</html>
